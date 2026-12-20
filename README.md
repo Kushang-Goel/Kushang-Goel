@@ -1,4 +1,6 @@
-<h1 align="center">Kushang Goel</h1><p align="center">
+<h1 align="center">Kushang Goel</h1>
+
+<p align="center">
   🎓 Data & Business Analyst | BCA Graduate | Pursuing MCA (AI & ML) 🚀
 </p>
 
@@ -10,96 +12,92 @@
 
 ---
 
-👨‍💻 About Me
+## 👨‍💻 About Me
 
-Data and Business Analyst skilled in Python, SQL, Excel, Power BI, and Tableau. Proficient in data analysis, visualization, reporting, and dashboard development. Pursuing an MCA in Artificial Intelligence and Machine Learning after completing a BCA in Computer Science/Information Technology, with a strong interest in delivering data-driven business insights.
-
----
-
-🎓 Education
-
-- Master of Computer Applications (MCA - AI & ML): Amity University (2025 – Present)
-
-- Bachelor of Computer Applications (BCA - CS/IT): Sirifort Institute of Management Studies, GGSIPU (2022 – 2025)
-
-- Senior Secondary (CBSE): Shaheed Rajpal DAV Public School (2021 – 2022)
-
-- Secondary (CBSE): Shaheed Rajpal DAV Public School (2019 – 2020)
+Data & Business Analyst skilled in SQL, Power BI, Python, and Excel, with hands-on experience in cleaning data, building automated ETL pipelines, and creating KPI dashboards. Currently pursuing an MCA in AI & ML, focused on turning raw business data into clear insights for better decisions.
 
 ---
 
-🚀 My Expertise
+## 🎓 Education
 
-- 📊 Data & Business Analytics: Transforming complex datasets into actionable business insights and dashboards using Python, MySQL, Microsoft Excel & Power BI/Tableau.
-
-- 💻 Software Testing: Designing and executing test cases, performing manual, functional, UI, system, and usability testing to verify software quality.
-
-- 🤖 Artificial Intelligence & Machine Learning: Implementing NLP models, predictive algorithms, and machine learning pipelines to solve complex real-world problems.
-
-- ⚡ Computer Science & Information Technology: Strong understanding of fundamental computer science principles, software systems, and modern information technology concepts.
+- **Master of Computer Applications (MCA - AI & ML):** Amity University Noida (2025 – Jul 2027)
+- **Bachelor of Computer Applications:** Sirifort Institute of Management Studies, GGSIPU (2022 – 2025)
+- **Senior Secondary (Class XII, CBSE):** Shaheed Rajpal DAV Public School (2021 – 2022)
+- **Secondary (Class X, CBSE):** Shaheed Rajpal DAV Public School (2019 – 2020)
 
 ---
 
-⚡ Technical Skills
+## 🚀 My Expertise
 
-- Programming Languages: Python, HTML, CSS
-
-- Database: MySQL
-
-- Analytical Tools: Microsoft Excel, Microsoft Power BI, Tableau
-
-- Testing Skills: Manual Testing, Functi onal Testing, UI Testing, System Testing, Usability Testing
+- 📊 **Data & Business Analytics:** Turning raw datasets into clear insights and KPI dashboards using SQL, Python, Microsoft Excel, and Power BI.
+- ⚙️ **Data Engineering:** Building automated ETL pipelines with Apache Airflow and PySpark, and designing PostgreSQL schemas with ER diagrams.
+- 💻 **Software Testing:** Designing and executing manual, functional, UI, and usability test cases to verify software quality.
+- 🤖 **AI & ML:** Pursuing MCA in AI & ML, with hands-on projects in fraud detection, sentiment analysis (NLP), and recommendation systems using Python.
 
 ---
 
-🚀 Featured Projects
+## ⚡ Technical Skills
 
-💳 Credit Card Fraud Detection
-
-- Developed a machine learning model using Python to detect fraudulent transactions through data preprocessing, feature engineering, and predictive modeling.
-
-📈 Cryptocurrency Market Analyzer
-
-- Built a cryptocurrency market analyzer to monitor real-time prices, visualize historical trends, and generate data-driven insights through interactive dashboards.
-
-💬 Sentiment Analysis
-
-- Developed an NLP-based sentiment analysis model using Python to preprocess text, classify customer sentiment, and extract actionable insights from reviews.
-
-
-🛒 E-commerce Platform
-
-- Contributed to a team-based e-commerce web application by designing login and registration pages, performing manual testing, managed project databases and test data.
-
-🎬 Movie Recommendation System
-
-- Developed a movie recommendation system using Python and machine learning to analyze user preferences, generate personalized movie recommendations, and enhance user experience.
-
-🛍️ Product Recommendation System
-
-- Developed a product recommendation system using Python and machine learning to analyze user preferences, generate personalized product recommendations, and enhance user experience.
-
-🤖 Student ID Generator
-
-- A Streamlit-based ID card generator that creates QR-enabled student ID cards from Excel data. 
+- **Databases:** SQL (MySQL, PostgreSQL)
+- **Analytical Tools:** Microsoft Power BI (DAX), Microsoft Excel (XLOOKUP, Pivot Tables, Power Query), Tableau
+- **Programming & Web:** Python (Pandas, NumPy, Matplotlib, PySpark), HTML, CSS
+- **Data Engineering:** ETL Pipelines (Apache Airflow), ER Diagrams (Draw.io)
+- **Testing:** Manual, Functional, Usability, and UI Testing
 
 ---
 
-💼 Work Experience
+## 💼 Work Experience
 
-🔹 Incubation Internship Training Program – PySpiders
+### 🔹 Data Analyst Intern | PNF Consulting, Delhi (Sep 2026 – Present)
 
-- Worked with Python, SQL, Excel, Power BI, and Tableau to collect, clean, analyze, and visualize data from multiple sources. Developed interactive dashboards and reports to monitor key performance indicators and support business decision-making. Performed data validation, transformation, and exploratory data analysis to identify trends and generate actionable insights. Collaborated on reporting initiatives to improve data accuracy, operational efficiency, and data-driven business processes.
+- Validate and clean multi-source datasets using Python (Pandas, NumPy, Matplotlib) and Excel (Power Query), and design PostgreSQL schemas with ER diagrams (Draw.io) for structured data storage.
+- Run automated ETL pipelines using Apache Airflow and PySpark, and build Power BI and Excel (XLOOKUP, Pivot Tables) KPI dashboards to track key business metrics.
 
-🔹 Summer Training Internship – Sirifort Institute of Management Studies (GGSIPU)
+### 🔹 Incubation Internship Training Program (Data Analytics) | PySpiders, Delhi (Jun 2025 – Dec 2025)
 
-- Contributed to a team-based e-commerce web application by designing, executing, and documenting test cases. Performed Manual, Functional, UI, System, and Usability Testing to evaluate application functionality, user interface, and overall user experience. Designed login and registration pages using HTML and CSS, managed project databases and test data, identified and documented defects, and collaborated with team members to improve application quality, functionality, and performance.
+- Trained in data cleaning and transformation using Python and SQL (MySQL), writing joins, subqueries, and aggregations on relational databases to prepare clean, analysis-ready datasets.
+- Learned data visualization in Tableau and built interactive Power BI dashboards using DAX measures to track performance trends, compare key metrics, and support business reporting.
+
+### 🔹 Summer Training Internship (Web Development) | Sirifort Institute of Management Studies (GGSIPU), Delhi (Jul 2024 – Nov 2024)
+
+- Collaborated in a team of 4 to build a full-stack e-commerce website, developing responsive login and registration pages using HTML and CSS and setting up the database for user records.
+- Executed manual, functional, usability, and UI test cases across website workflows to identify, track, and fix bugs before release, ensuring a reliable user experience.
 
 ---
 
-🏆 Certifications & Training
+## 🚀 Featured Projects
 
-🔹 Professional Certifications
+### 📈 Omnichannel Retail Data Analysis
+Performed EDA on multi-source sales data using Python (Pandas, NumPy, Matplotlib) and SQL to identify top-selling categories and revenue trends, and summarized findings in Excel using Pivot Tables.
+*(Internship project, code not public)*
+
+### 📊 Sales & Financial Performance Dashboard
+Built a Power BI dashboard using DAX to track regional sales and profit margins, and automated monthly financial reports using Power Query and XLOOKUP.
+*(Internship project, code not public)*
+
+### 🎬 Product & Movie Recommendation Systems
+Built product and movie recommendation systems using Python (Pandas, Scikit-learn) and Pickle, with an interactive Streamlit web app for personalized suggestions.
+
+### 🛒 E-commerce Website
+Built a full-stack e-commerce website in a team of 4 using the MERN stack (MongoDB, Express.js, React, Node.js) with user registration, login, product listings, cart, checkout, and payment gateway integration.
+
+### 💳 Credit Card Fraud Detection
+Built a machine learning model using Python to detect fraudulent transactions, covering data preprocessing, feature engineering, and predictive modeling.
+
+### 📉 Cryptocurrency Market Analyzer
+Built a cryptocurrency market analyzer to monitor real-time prices and visualize historical trends, with interactive dashboards for data-driven insights.
+
+### 💬 Sentiment Analysis
+Built an NLP-based sentiment analysis model using Python to preprocess text, classify customer sentiment, and extract actionable insights from reviews.
+
+### 🪪 Student ID Generator
+Built a Streamlit app that generates QR-enabled student ID cards from Excel data.
+
+---
+
+## 🏆 Certifications & Training
+
+### 🔹 Professional Certifications
 
 - Data Analyst Professional Certificate | Meta
 - GenAI Powered Data Analytics Job Simulation | Tata
@@ -113,18 +111,14 @@ Data and Business Analyst skilled in Python, SQL, Excel, Power BI, and Tableau. 
 - The Complete Full-Stack Web Development Bootcamp | Udemy
 - Certificate of Merit | Sirifort Institute of Management Studies (GGSIPU)
 
----
-
-🔹 Industry Workshops & Hackathons
+### 🔹 Industry Workshops & Hackathons
 
 - Data Analytics Hackathon | CodTech IT Solutions
 - Power BI Hackathon | Snestron Systems
 - AI Tools & ChatGPT Workshop | Be10x
 - Digital Marketing Bootcamp | YHills
 
----
-
-🔹 Amity University Certifications
+### 🔹 Amity University Certifications
 
 - Building the Future of Computing
 - Professional & Life Skills
