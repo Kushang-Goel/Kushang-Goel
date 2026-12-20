@@ -1,7 +1,7 @@
 <h1 align="center">Kushang Goel</h1>
 
 <p align="center">
-  🎓 Data & Business Analyst | BCA Graduate | Pursuing MCA (AI & ML) 🚀
+  🎓 Data & Business Analyst | SQL, Power BI, Python, Excel 🚀
 </p>
 
 <p align="center">
