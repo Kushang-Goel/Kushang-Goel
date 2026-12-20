@@ -135,8 +135,8 @@ Built a Streamlit app that generates QR-enabled student ID cards from Excel data
 <p align="center"> 📊 GitHub Stats </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kg250205&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kg250205&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Kushang-Goel&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Kushang-Goel&theme=tokyonight" />
 </p>
 
 ---
