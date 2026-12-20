@@ -20,7 +20,7 @@ Data & Business Analyst skilled in SQL, Power BI, Python, and Excel, with hands-
 
 ## 🎓 Education
 
-- **Master of Computer Applications (AI & ML):** Amity University Noida (2025 – Jul 2027)
+- **Master of Computer Applications (Artificial Intelligence & Machine Learning):** Amity University Noida (2025 – Jul 2027)
 - **Bachelor of Computer Applications:** Sirifort Institute of Management Studies, GGSIPU (2022 – 2025)
 - **Senior Secondary (Class XII):** Shaheed Rajpal DAV Public School, CBSE (2021 – 2022)
 - **Secondary (Class X):** Shaheed Rajpal DAV Public School, CBSE (2019 – 2020)
